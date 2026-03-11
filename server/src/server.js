@@ -4,7 +4,7 @@ import cors from 'cors';
 import connectDB from './dbConfig/dbConfig.js';
 import { errorHandler, notFound } from './middleware/errorHandler.js';
 import authRoute from './routes/authRoutes.js'
-import contacrRoute from './routes/contactRoutes.js'
+import contactRoute from './routes/contactRoutes.js'
 // Load environment variables
 dotenv.config();
 
@@ -20,7 +20,7 @@ app.use(express.urlencoded({ extended: false }));
 
 // Routes
 app.use('/api/auth', authRoute);
-app.use('/api/contacts', contacrRoute);
+app.use('/api/contacts', contactRoute);
 
 // Health check route
 app.get('/api/health', (req, res) => {
